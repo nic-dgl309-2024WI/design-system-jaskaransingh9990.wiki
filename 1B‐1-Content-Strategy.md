@@ -67,3 +67,56 @@ Baljit a new businessman needs  way to identify and understand the planting busi
 6.About Outback Nursery
 * Brief Overview: Provide a concise introduction to Outback Nursery's history, values, and commitment to quality.
 * Learn More CTA: Link to the full "About Us" page for those interested in a deeper understanding.
+### Product page
+1.Categories Section
+* Display major categories: Trees, Shrubs, Flowers, Garden Supplies.
+* Thumbnail Images: For each category, provide visually appealing images.
+***
+
+2.Product Listings
+* Individual Product Tiles: Featuring product images, names, and brief descriptions.
+* Price Tags: Clearly display the prices of each product.
+***
+3.Product Subcategory Pages
+* Detailed Product Descriptions: Include information on size, sunlight requirements, care tips, and potential uses.
+* Additional Images: Showcase the plant from different angles or in various settings.
+***
+### Blog Page
+1.Latest Blog Post
+* Headlines and Thumbnails: Display the most recent blog posts with captivating headlines and images.
+***
+
+2.Categories Section
+* Featured Categories: Gardening Tips, Plant Care, Landscaping Ideas.
+* Links: Direct users to specific blog categories of interest.
+***
+### About Us Page
+1.Nursery History
+* Detailed Narrative: Share the story of how Outback Nursery started, its growth, and any significant milestones.
+* Historical Images: Include pictures of the nursery's early days.
+***
+
+2.Our Team
+* Individual Profiles: Introduce key team members with photos and brief bios.
+* Roles and Responsibilities: Outline the roles and expertise of each team member.
+***
+3.Customer Testimonials
+* More Extensive Collection: Include a comprehensive list of customer testimonials.
+* Arrange by Theme: Group testimonials by category (e.g., customer service, product quality).
+***
+### Contact Page
+1.Contact Form
+* Fields: Name, Email, Subject, Message.
+* Submit Button.
+2.Address information
+* Street Address, City, State, ZIP Code.
+* Google Map: Embed a map for visual reference.
+***
+3.Physical Address
+* Provide multiple contact options for convenience.
+***
+4.Business Hours
+* Specify the hours during which the nursery can be reached.
+***
+5.Social Media Links
+* Icons linking to the nursery's social media profiles.
