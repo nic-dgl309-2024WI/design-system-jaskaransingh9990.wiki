@@ -15,5 +15,19 @@
 * Content - universal content : Content in navbar should be arrange according to thier importance and left to right.
 * Content - universal content : The universal content like header and footer should be written once not in every page.
 * Sitemap : Sitemap should  matches to  content outline and should have Includes sub-pages,is easy to understand, CTAs and purpose are clearly defined,
- 
+## Revisions
+* About mistake in git commits next time i will take care.
+* Typos and grammatical errors : i tried to correct them.
+* Image is a bit casual : feedback says image is not accurate so i changed it.
+## Reflection 
+1. What did you learn?
+i learnt how to make developer page what information to include and how to format text and image. I also got knowledge about how to make content strategy what things to keep in mind while making it like user persona,business goals,needs statements,formatting. Now i also know how to make site map.
+2. What would you do differently?
+Next time i will make sure to not do commit,grammer and typo errors. I will use professional image next time.
+3.  Was anything unclear in the instructions?
+ instructions was clear  it is my mistake.
+4. Did anything really ‘click’ for you in this part of your project?
+No
+5.How are you feeling about your project overall?
+I am feeling great about this project. i am learning new things and making progress.
 
