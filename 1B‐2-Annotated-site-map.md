@@ -3,3 +3,5 @@
 ![3](https://github.com/nic-dgl309-2024WI/design-system-jaskaransingh9990/assets/144161095/340c2faa-9cdf-4475-9b84-1d9ff3975993)
 ![4](https://github.com/nic-dgl309-2024WI/design-system-jaskaransingh9990/assets/144161095/d8589311-2b62-4ff2-b420-7e3948f520fe)
 ![5](https://github.com/nic-dgl309-2024WI/design-system-jaskaransingh9990/assets/144161095/106f7d4c-4375-45d1-9a2c-45a41271272d)
+![6](https://github.com/nic-dgl309-2024WI/design-system-jaskaransingh9990/assets/144161095/9895b6b2-843c-4654-be4f-853b27716fad)
+![7](https://github.com/nic-dgl309-2024WI/design-system-jaskaransingh9990/assets/144161095/23624aa7-40ea-4655-8e1d-5d98620060ff)
