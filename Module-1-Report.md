@@ -19,6 +19,7 @@
 * About mistake in git commits next time i will take care.
 * Typos and grammatical errors : i tried to correct them.
 * Image is a bit casual : feedback says image is not accurate so i changed it.
+* I added the universal content in site  map.
 ## Reflection 
 1. What did you learn?
 ***
