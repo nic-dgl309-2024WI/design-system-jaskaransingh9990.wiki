@@ -32,3 +32,15 @@
 6.Define use of each font
 
 7.Define utility classes for each font
+
+### The problems in code
+
+1.BEM and namespace
+
+2.Comments in css
+
+3.Comments in html
+
+4.Variables 
+
+5. Utility class for variable
