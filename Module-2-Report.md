@@ -4,12 +4,12 @@
 2.Color and Accessibility
 3.Typography and Accessibility
 ## Feedback
-The problems in template page 
+### The problems in template page 
 1.active state
 The problems in color page
 1.Neutral tones for background
 2.White need second class
-The problems in typography page 
+### The problems in typography page 
 1.Headings typeface appropriate for client
 2.A-Z in both typeface 
 3.Utility classes for each font
