@@ -44,3 +44,26 @@
 4.Variables 
 
 5.Utility class for variable
+
+## Revisions
+
+## Reflection
+What did you learn? 
+
+I learnt about typography, colors accessibility. i also learnt about utilities classes and variables. 
+
+What would you do differently?
+
+Next time i will use what i have learnt in this module.
+
+Was anything unclear in the instructions? 
+
+yes, instructions was clear
+
+Did anything really ‘click’ for you in this part of your project?
+
+yes i found utilities classes and variables interesting and useful.
+
+How are you feeling about your project overall? Any concerns?
+
+I am feeling great about project.
