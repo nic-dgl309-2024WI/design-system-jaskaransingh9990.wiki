@@ -71,6 +71,8 @@
 
 12.Add second tone of white color.
 
+13. Add utility class for each variable.
+
 ## Reflection
 What did you learn? 
 
