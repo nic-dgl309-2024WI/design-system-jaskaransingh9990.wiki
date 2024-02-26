@@ -47,6 +47,26 @@
 
 ## Revisions
 
+1.Change the active state of index page.
+
+2.Change Hover  state color.
+
+3.Change the typeface of heading.
+
+4.A-Z in both typeface.
+
+5.Add define section of fonts.
+
+6.Define use of each font.
+
+7.Add Utility  classes for each font displayed.
+
+8.Make difference between fonts visuals alone.
+
+9.Add comments in css.
+
+10.Add comments in html.
+
 ## Reflection
 What did you learn? 
 
