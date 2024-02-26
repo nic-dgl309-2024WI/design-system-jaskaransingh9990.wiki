@@ -67,6 +67,10 @@
 
 10.Add comments in html.
 
+11.Add  neutral tones for background color.
+
+12.Add second tone of white color.
+
 ## Reflection
 What did you learn? 
 
