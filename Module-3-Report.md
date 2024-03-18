@@ -43,3 +43,24 @@ Containers
 * Not using utility classes when you should be (ie. color-box-primary - should not include the colour so you don't have to create so many redundant classes)
 
 ## Reflection
+
+### About me 
+* worked on all points
+
+### Nav 
+* corrected links wrapping
+
+### Colours 
+* Worked on all points
+
+### Typography
+
+* Add vertical spacing to separate content areas
+
+### Spacing
+
+* Worked on all points
+
+### Containers
+
+* Made Container width resposive
