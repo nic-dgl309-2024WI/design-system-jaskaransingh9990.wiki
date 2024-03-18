@@ -69,7 +69,7 @@ Containers
 ## Reflection
 What did you learn? 
 
-I learnt about typography, colors accessibility. i also learnt about utilities classes and variables. 
+I learnt about spacing and containers in website
 
 What would you do differently?
 
@@ -77,12 +77,9 @@ Next time i will use what i have learnt in this module.
 
 Was anything unclear in the instructions? 
 
-yes, instructions was clear
+no, instructions was clear
 
 Did anything really ‘click’ for you in this part of your project?
 
-yes i found utilities classes and variables interesting and useful.
+yes i found that how little change in space in between content on page change the look of website.  
 
-How are you feeling about your project overall? Any concerns?
-
-I am feeling great about project.
