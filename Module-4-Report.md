@@ -20,3 +20,6 @@
 * Match color's with design system
 * Change size og h1 and h2
 * Complete design system pages
+* Some very large commits
+* Some commits have content on them that is not indicated by the message
+* Missing some namespaces and BEM
