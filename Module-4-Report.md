@@ -15,3 +15,7 @@
 * Add more content in testimonials section and make image size bigger
 * Remove step1,step2,step3 inside certificate section
 * Change background color of Accordion
+* Decrease size of map and add content inside contact us section
+* Work on CTA's
+* Match color's with design system
+* Change size og h1 and h2
