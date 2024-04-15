@@ -4,3 +4,14 @@
 * Outback Nursery code
 * Design System code
 * Testing
+## Feedback
+* Change logo image with text
+* Decrease size of header
+* Add hover state to top navbar links
+* Change opacity of hero image.
+* Remove paragraph inside hero section
+* Arrows inside best sellers are too far from images
+* Make about us section image bigger and decrease content inside paragraph
+* Add more content in testimonials section and make image size bigger
+* Remove step1,step2,step3 inside certificate section
+* Change background color of Accordion
