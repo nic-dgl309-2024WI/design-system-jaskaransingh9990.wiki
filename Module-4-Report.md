@@ -31,14 +31,14 @@
 * I added hover state to top navbar links of nursery page
 * I changed opacity of hero image
 * I removed paragraph inside hero section
-* Changed position of arrows of carousel
-* I Made about us section image bigger and decreased content inside paragraph
-* Added more content in testimonials section and made image size bigger
-* Removed step1,step2,step3 inside certificate section
+* I changed position of arrows of carousel
+* I made about us section image bigger and decreased content inside paragraph
+* I added more content in testimonials section and made image size bigger
+* I removed step1,step2,step3 inside certificate section
 * I changed background color of Accordion
 * I decreased size of map and added content inside contact us section
 * I worked on CTA's
 *
 * I changed size of h1 and h2
-* I Completed design system pages
+* I completed design system pages
 * I tried to write small commits and to write clear message
