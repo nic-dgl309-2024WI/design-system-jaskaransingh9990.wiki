@@ -7,7 +7,7 @@
 ## Feedback
 * Change logo image with text
 * Decrease size of header
-* Add hover state to top navbar links
+* Add hover state to top navbar links of nursery page
 * Change opacity of hero image.
 * Remove paragraph inside hero section
 * Arrows inside best sellers are too far from images
@@ -18,10 +18,16 @@
 * Decrease size of map and add content inside contact us section
 * Work on CTA's
 * Match color's with design system
-* Change size og h1 and h2
+* Change size of h1 and h2
 * Complete design system pages
 * Some very large commits
 * Some commits have content on them that is not indicated by the message
 * Missing some namespaces and BEM
 
 ## Revisions
+
+* I changed logo image with text
+* I decreased size of header
+* I added hover state to top navbar links of nursery page
+* I changed opacity of hero image
+* I removed paragraph inside hero section
