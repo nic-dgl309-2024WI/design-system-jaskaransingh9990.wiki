@@ -35,5 +35,9 @@
 * Made about us section image bigger and decreased content inside paragraph
 * Added more content in testimonials section and made image size bigger
 * Removed step1,step2,step3 inside certificate section
-* I Changed background color of Accordion
+* I changed background color of Accordion
+* I decreased size of map and added content inside contact us section
+* I worked on CTA's
+* I changed size of h1 and h2
+* I Completed design system pages
 * 
