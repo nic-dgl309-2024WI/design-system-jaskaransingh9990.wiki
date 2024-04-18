@@ -31,3 +31,9 @@
 * I added hover state to top navbar links of nursery page
 * I changed opacity of hero image
 * I removed paragraph inside hero section
+* Changed position of arrows of carousel
+* Made about us section image bigger and decreased content inside paragraph
+* Added more content in testimonials section and made image size bigger
+* Removed step1,step2,step3 inside certificate section
+* I Changed background color of Accordion
+* 
