@@ -71,5 +71,5 @@ I am amazed to see how big project  i made in last 3 months
 * I changed hover state for links
 * Added hover state to top navbar links 
 * I made heading of all design system pages same to each other like size, typography, color same
-
+* I changed colors page colors to match nursery website
  
