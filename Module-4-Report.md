@@ -32,7 +32,7 @@
 * I changed opacity of hero image
 * I removed paragraph inside hero section
 * Changed position of arrows of carousel
-* Made about us section image bigger and decreased content inside paragraph
+* I Made about us section image bigger and decreased content inside paragraph
 * Added more content in testimonials section and made image size bigger
 * Removed step1,step2,step3 inside certificate section
 * I changed background color of Accordion
@@ -41,4 +41,4 @@
 *
 * I changed size of h1 and h2
 * I Completed design system pages
-* 
+* I tried to write small commits and to write clear message
