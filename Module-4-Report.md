@@ -38,6 +38,7 @@
 * I changed background color of Accordion
 * I decreased size of map and added content inside contact us section
 * I worked on CTA's
+*
 * I changed size of h1 and h2
 * I Completed design system pages
 * 
