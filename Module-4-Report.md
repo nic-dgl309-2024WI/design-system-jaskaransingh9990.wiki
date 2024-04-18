@@ -38,7 +38,7 @@
 * I changed background color of Accordion
 * I decreased size of map and added content inside contact us section
 * I worked on CTA's
-*
+* I matched color page colors with nursery website
 * I changed size of h1 and h2
 * I completed design system pages
 * I tried to write small commits and to write clear message
