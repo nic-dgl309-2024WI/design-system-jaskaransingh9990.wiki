@@ -19,3 +19,6 @@ Mobile
 ![mobiletest](https://github.com/nic-dgl309-2024WI/design-system-jaskaransingh9990/assets/144161095/76bda7d4-ab52-418f-8c77-ec613ed0eea6)
 ### Accessibility testing 
 ![Screenshot 2024-04-13 220650](https://github.com/nic-dgl309-2024WI/design-system-jaskaransingh9990/assets/144161095/6fc45a33-a820-429c-8019-f7e940e86666)
+
+After
+![Screenshot 2024-04-18 213246](https://github.com/nic-dgl309-2024WI/design-system-jaskaransingh9990/assets/144161095/ee9653f6-047d-4906-a390-642adb8a192c)
